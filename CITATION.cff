@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "润泽说 道可道之管子"
+type: book
+authors:
+  - family-names: 乔
+    given-names: 忠
+    alias: 润泽（Runze）
+version: 0.1.0
+date-released: 2026-12-09
+license: CC-BY-NC-SA-4.0
+repository-code: https://github.com/q1z2q3-debug/daokedao-guanzi
+url: https://q1z2q3-debug.github.io/daokedao-guanzi/
+abstract: "《管子》七十六篇选格通释读本：八组选要篇为五卷二十四格，每格十四节，双图双版。"

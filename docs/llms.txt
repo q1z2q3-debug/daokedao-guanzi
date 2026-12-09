@@ -1,0 +1,37 @@
+# 润泽说 道可道之管子
+
+> 《管子》四体分卷通释读本：六卷、五十三篇、五十三格；每格固定十四节，原文依孙诒让《管子间诂》，参校毕沅、王念孙、俞樾；异文入「校勘与句读」，真伪入「真伪与晚出」。
+
+## 怎么取（先读这四条再动手）
+
+1. 通读：读 `FULL.md`（约 0.0 MB；章 `##`、节 `###`，可按 index 的字节偏移定点切）。
+2. 取单节：`index.json` 的 `chapters[i].sections_index[j]` 给 `start/end`（UTF-8 字节），对 `FULL.md` 切一刀即得「某篇第九节」，不必吞整篇。
+
+3. 定点核查／引用：读 `index.json`，按 id 取 `md_raw`（纯 ASCII 名，图以链接给出）；回链分两种：机读取文本走 raw（`md_raw`/`page_raw_html`/`fig_raw_svg`，纯文本、跨环境稳）；人要看图必须走 Pages（`story`/`fig`）——raw 的 html/svg 以 text/plain 返回，打开是源码不是画面。
+4. 不要假设 Pages 可达：部分抓取环境会拦 `github.io`；raw 一侧始终可用。
+
+## 已知限制
+
+- 单篇 md 内两处图以 Markdown 链接给出（raw），SVG 本体在 `fig_raw_svg`。
+- `fig`（SVG）为 760×540；图一页内联高度按 1560 px 预留（`story_min_height`）。
+- 断语在每篇末「本篇题目」一行；引用时请连断语一并引。
+- 图一（故事图／论式图）是 HTML：给读者看必须用 `story`（Pages）；把 `story_raw_html` 贴进渲染器只会得到源码。
+
+## 授权与签名
+
+- APK 长期沿用 debug 证书（SHA-256 `25bfd298…`），不做正式 release 证书；代价是保留 `.debug.keystore` 即可覆盖升级，keystore 丢失则同包名无法直升。
+
+## 入口
+
+- 合卷：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/FULL.md
+- 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/index.json
+- 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ001.md … GZ053.md
+- 站点卷首：https://q1z2q3-debug.github.io/daokedao-guanzi/book.html
+- 版本：v0.1.0；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+
+## 逐篇（源文）
+
+
+### 卷一（1 章）
+
+- GZ001 卷一·牧民— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ001.md

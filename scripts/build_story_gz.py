@@ -1,0 +1,179 @@
+# -*- coding: utf-8 -*-
+"""故事图 v2 生成器：导读四格 + 分幕（场景/对白/后果/史源）+ 一线 + 余波 + 读法。
+用法：python3 scripts/build_story_gz.py            # 生成 DATA 里全部
+      python3 scripts/build_story_gz.py gz012a     # 只生成一张
+"""
+import os, sys, html
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+CSS = """html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}"""
+
+DOC = """<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · %(title)s</title>
+<style>
+%(css)s
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · %(kind)s　GUANZI</div>
+    <h1>%(title)s</h1>
+    <div class="sub">%(sub)s</div>
+  </div>
+%(meta)s
+%(acts)s
+%(tl)s
+<div class="after"><b>余波</b><p>%(after)s</p></div>
+<div class="howto"><b>读法</b><ol>%(howto)s</ol></div>
+  <div class="foot">%(foot)s</div>
+</div>
+</body>
+</html>
+"""
+
+
+def story(cid, title, sub, meta, acts, tl, after, howto, foot, kind="故事图", tlhead="一线 · 本年前后"):
+    m = "".join('<div><b>%s</b><span>%s</span></div>' % (k, v) for k, v in meta)
+    a_html = []
+    for i, a in enumerate(acts, 1):
+        cls = "act has-dlg" if a.get("dlg") else "act"
+        parts = ['<div class="%s">' % cls,
+                 '  <div class="act-hd"><span class="no">%02d</span><h2>%s</h2><span class="when">%s</span></div>'
+                 % (i, a["h"], a.get("when", ""))]
+        parts.append('  <div class="scene">')
+        for p in a.get("ps", []):
+            parts.append("    <p>%s</p>" % p)
+        if a.get("steps"):
+            parts.append('    <div class="step">')
+            for k, v in a["steps"]:
+                parts.append('      <div><em>%s</em>%s</div>' % (k, v))
+            parts.append('    </div>')
+        for who, say in a.get("dlg", []):
+            parts.append('    <div class="dlg"><span class="who">%s</span><span class="say">「%s」</span></div>' % (who, say))
+        parts.append("  </div>")
+        if a.get("effect"):
+            parts.append('  <div class="effect"><b>后果</b>%s</div>' % a["effect"])
+        if a.get("src"):
+            parts.append('  <div class="src"><b>史源</b>%s</div>' % a["src"])
+        parts.append("</div>")
+        a_html.append("\n".join(parts))
+
+    t = "".join('<div class="tl-item"><em>%s</em><span>%s</span></div>' % (k, v) for k, v in tl)
+    tl_html = ('<div class="tl"><div class="tl-h">%s</div><div class="tl-track">%s</div></div>' % (tlhead, t)) if tl else ""
+    h = "".join("<li>%s</li>" % x for x in howto)
+
+    doc = DOC % dict(kind=kind, title=title, css=CSS, sub=sub, meta='<div class="meta">%s</div>' % m,
+                     acts="\n".join(a_html), tl=tl_html, after=after, howto=h, foot=foot)
+    open(os.path.join(ROOT, "assets/story/%s.html" % cid), "w", encoding="utf-8").write(doc)
+    return len(doc)
+
+
+DATA = {}
+
+
+DATA["gz001a"] = dict(
+    title="牧民五段",
+    sub="GZ001　卷一 经言　论说体｜经文见《管子·牧民第一》，五段递进：国颂、四维、四顺、十一经、六亲五法",
+    kind="论式图",
+    meta=[("时", "战国·稷下（托名管仲）"), ("地", "齐"), ("体", "五段格言"), ("眼", "仓廪→四维→民心→十一经→君德")],
+    acts=[
+        dict(h="国颂：先立粮仓", when="第一段", ps=[
+            "开篇不谈仁义，先谈两件事：务四时，守仓廪。四时是农时，仓廪是粮储——一个国家的底，先是一个仓库。",
+            "接着是一串因果：国多财则远者来，地辟举则民留处，仓廪实则知礼节，衣食足则知荣辱，上服度则六亲固，四维张则君令行。",
+        ], steps=[("务在四时", "顺天时以生财"), ("守在仓廪", "聚地利以足食")],
+           effect="六句一路递进，到「四维张则君令行」收——政令能不能行，最终不在令，在维。",
+           src="《管子·牧民》第一段「国颂」"),
+        dict(h="四维：礼义廉耻", when="第二段", ps=[
+            "「国有四维，一维绝则倾，二维绝则危，三维绝则覆，四维绝则灭。」四级递进，最后一级是不可逆的：灭不可复错。",
+            "然后给四维下操作定义：礼不逾节，义不自进，廉不蔽恶，耻不从枉。四句皆是「不」，不是「要」——四维是四条界限。",
+        ], dlg=[("经文", "何谓四维？一曰礼，二曰义，三曰廉，四曰耻。")],
+           effect="断维四级是全书最重的一张风险表：倾可正，危可安，覆可起，灭不可复错。",
+           src="《管子·牧民》第二段「四维」"),
+        dict(h="四顺：从民四欲", when="第三段", ps=[
+            "由「维」转「心」。民恶忧劳，我佚乐之；恶贫贱，我富贵之；恶危坠，我存安之；恶灭绝，我生育之。",
+            "每一「予」都对应一「取」：能佚乐之，则民为之忧劳。这不是慈善，是兑换。",
+        ], dlg=[("经文", "故知予之为取者，政之宝也。")],
+           effect="「刑罚不足以畏其意，杀戮不足以服其心」二句，是全篇对唯法论的反驳。",
+           src="《管子·牧民》第三段「四顺」"),
+        dict(h="十一经：十一条行政律", when="第四段", ps=[
+            "由「心」转「政」。十一事排成两列：前七是「怎么做」，后四是「不许做什么」。",
+            "错国于不倾之地（授有德）、积于不涸之仓（务五谷）、藏于不竭之府（养桑麻育六畜）、下令于流水之原（令顺民心）、使民于不争之官（各为其所长）、明必死之路（严刑罚）、开必得之门（信庆赏）。",
+            "后四：不为不可成（量民力）、不求不可得（不强所恶）、不处不可久（不偷一时）、不行不可复（不欺其民）。",
+        ], steps=[("前七", "立事：地基、粮、财、令、职、刑、赏"), ("后四", "立界：量力、不强、不偷、不欺")],
+           effect="十一条全是可执行的条目，不是格言——这是《管子》最像官署文书的地方。",
+           src="《管子·牧民》第四段「十一经」"),
+        dict(h="六亲五法：收到君身", when="第五段", ps=[
+            "末段说界：以家为家，以乡为乡，以国为国，以天下为天下；不要把治家的私情越界使用。",
+            "再说缰绳：御民之辔，在上之所贵；道民之门，在上之所先；召民之路，在上之所好恶。君求之则臣得之，君嗜之则臣食之。",
+        ], dlg=[("经文", "如地如天，何私何亲？如月如日，唯君之节。")],
+           effect="全篇落点不在民，在君：一切「顺民心」的最后一道关卡，是君主自己有没有私。",
+           src="《管子·牧民》第五段「六亲五法」"),
+    ],
+    tl=[("一", "国颂：仓廪与四维"), ("二", "四维：四级断维"), ("三", "四顺：予之为取"), ("四", "十一经：行政条目"), ("五", "六亲五法：君德")],
+    tlhead="一线 · 五段递进",
+    after="五段读毕，可见《管子》的骨架：它先承认人是要吃饭的，再承认人是要体面的，然后把这两件事编成一套可以交给官吏去办的条目，最后回头问君主：你自己守不守这套条目？全书七十六篇，此后都在补这五段。",
+    howto=["先读第一段的因果链：哪一句是因，哪一句是果？把「仓廪实」与「四维张」摆在天平两端，看谁压谁。",
+           "再读四维的四句定义：全是「不」字句。想想为什么用否定式——界限比美德更可执行。",
+           "第三段要算账：每一次「予」，换回了什么「取」？若换不回，问题出在予，还是出在信？",
+           "第四段十一条，抄下来做一张表：前七条是「做什么」，后四条是「不做什么」。一个组织若只有前七条，会怎样？",
+           "第五段问自己：我所在的地方，上之所贵是什么？下面的人正在照着它做什么？"],
+    foot="本书按：此篇为全书总纲，五段即五层：物→德→心→政→君。　润泽说 道可道之管子 · GZ001",
+)
+
+if __name__ == "__main__":
+    only = sys.argv[1:] or list(DATA)
+    for k in only:
+        n = story(k, **DATA[k])
+        print("%s  %d bytes" % (k, n))
