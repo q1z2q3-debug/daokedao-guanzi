@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之管子",
- "version": "0.1.11",
- "count": 10,
+ "version": "0.1.13",
+ "count": 11,
  "total": 24,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/FULL.md",
- "full_bytes": 240488,
- "section_total": 140,
+ "full_bytes": 261930,
+ "section_total": 154,
  "sections": [
   "章旨",
   "原文",
@@ -26,7 +26,8 @@
  ],
  "pian": {
   "卷一": 6,
-  "卷二": 4
+  "卷二": 4,
+  "卷三": 1
  },
  "chapters": [
   {
@@ -49,92 +50,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 996,
-   "full_end": 24208,
+   "full_start": 1031,
+   "full_end": 24243,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 1023,
-     "end": 2124
+     "start": 1058,
+     "end": 2159
     },
     {
      "no": "二",
      "title": "原文（节录）",
-     "start": 2124,
-     "end": 5914
+     "start": 2159,
+     "end": 5949
     },
     {
      "no": "三",
      "title": "校勘与句读",
-     "start": 5914,
-     "end": 7321
+     "start": 5949,
+     "end": 7356
     },
     {
      "no": "四",
      "title": "字义",
-     "start": 7321,
-     "end": 8356
+     "start": 7356,
+     "end": 8391
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 8356,
-     "end": 13463
+     "start": 8391,
+     "end": 13498
     },
     {
      "no": "六",
      "title": "篇旨与结构",
-     "start": 13463,
-     "end": 14540
+     "start": 13498,
+     "end": 14575
     },
     {
      "no": "七",
      "title": "义理四论与反证",
-     "start": 14540,
-     "end": 16816
+     "start": 14575,
+     "end": 16851
     },
     {
      "no": "八",
      "title": "管学之辨",
-     "start": 16816,
-     "end": 18046
+     "start": 16851,
+     "end": 18081
     },
     {
      "no": "九",
      "title": "名物与制度",
-     "start": 18046,
-     "end": 19289
+     "start": 18081,
+     "end": 19324
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 19289,
-     "end": 20525
+     "start": 19324,
+     "end": 20560
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 20525,
-     "end": 21786
+     "start": 20560,
+     "end": 21821
     },
     {
      "no": "十二",
      "title": "真伪与晚出",
-     "start": 21786,
-     "end": 22902
+     "start": 21821,
+     "end": 22937
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 22902,
-     "end": 23195
+     "start": 22937,
+     "end": 23230
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 23195,
-     "end": 24208
+     "start": 23230,
+     "end": 24243
     }
    ]
   },
@@ -158,92 +159,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 24208,
-   "full_end": 45141,
+   "full_start": 24243,
+   "full_end": 45176,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 24235,
-     "end": 25444
+     "start": 24270,
+     "end": 25479
     },
     {
      "no": "二",
      "title": "原文（节录）",
-     "start": 25444,
-     "end": 28830
+     "start": 25479,
+     "end": 28865
     },
     {
      "no": "三",
      "title": "校勘与句读",
-     "start": 28830,
-     "end": 30114
+     "start": 28865,
+     "end": 30149
     },
     {
      "no": "四",
      "title": "字义",
-     "start": 30114,
-     "end": 31279
+     "start": 30149,
+     "end": 31314
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 31279,
-     "end": 35433
+     "start": 31314,
+     "end": 35468
     },
     {
      "no": "六",
      "title": "篇旨与结构",
-     "start": 35433,
-     "end": 36279
+     "start": 35468,
+     "end": 36314
     },
     {
      "no": "七",
      "title": "义理四论与反证",
-     "start": 36279,
-     "end": 38326
+     "start": 36314,
+     "end": 38361
     },
     {
      "no": "八",
      "title": "管学之辨",
-     "start": 38326,
-     "end": 39567
+     "start": 38361,
+     "end": 39602
     },
     {
      "no": "九",
      "title": "名物与制度",
-     "start": 39567,
-     "end": 40548
+     "start": 39602,
+     "end": 40583
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 40548,
-     "end": 41688
+     "start": 40583,
+     "end": 41723
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 41688,
-     "end": 42761
+     "start": 41723,
+     "end": 42796
     },
     {
      "no": "十二",
      "title": "真伪与晚出",
-     "start": 42761,
-     "end": 43823
+     "start": 42796,
+     "end": 43858
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 43823,
-     "end": 44122
+     "start": 43858,
+     "end": 44157
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 44122,
-     "end": 45141
+     "start": 44157,
+     "end": 45176
     }
    ]
   },
@@ -267,92 +268,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 45141,
-   "full_end": 70974,
+   "full_start": 45176,
+   "full_end": 71009,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 45168,
-     "end": 46328
+     "start": 45203,
+     "end": 46363
     },
     {
      "no": "二",
      "title": "原文（节录）",
-     "start": 46328,
-     "end": 52437
+     "start": 46363,
+     "end": 52472
     },
     {
      "no": "三",
      "title": "校勘与句读",
-     "start": 52437,
-     "end": 53758
+     "start": 52472,
+     "end": 53793
     },
     {
      "no": "四",
      "title": "字义",
-     "start": 53758,
-     "end": 54766
+     "start": 53793,
+     "end": 54801
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 54766,
-     "end": 61271
+     "start": 54801,
+     "end": 61306
     },
     {
      "no": "六",
      "title": "篇旨与结构",
-     "start": 61271,
-     "end": 62397
+     "start": 61306,
+     "end": 62432
     },
     {
      "no": "七",
      "title": "义理四论与反证",
-     "start": 62397,
-     "end": 64620
+     "start": 62432,
+     "end": 64655
     },
     {
      "no": "八",
      "title": "管学之辨",
-     "start": 64620,
-     "end": 65832
+     "start": 64655,
+     "end": 65867
     },
     {
      "no": "九",
      "title": "名物与制度",
-     "start": 65832,
-     "end": 66716
+     "start": 65867,
+     "end": 66751
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 66716,
-     "end": 67744
+     "start": 66751,
+     "end": 67779
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 67744,
-     "end": 68672
+     "start": 67779,
+     "end": 68707
     },
     {
      "no": "十二",
      "title": "真伪与晚出",
-     "start": 68672,
-     "end": 69767
+     "start": 68707,
+     "end": 69802
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 69767,
-     "end": 70045
+     "start": 69802,
+     "end": 70080
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 70045,
-     "end": 70974
+     "start": 70080,
+     "end": 71009
     }
    ]
   },
@@ -376,92 +377,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 70974,
-   "full_end": 100340,
+   "full_start": 71009,
+   "full_end": 100375,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 71001,
-     "end": 72356
+     "start": 71036,
+     "end": 72391
     },
     {
      "no": "二",
      "title": "原文（节录）",
-     "start": 72356,
-     "end": 79367
+     "start": 72391,
+     "end": 79402
     },
     {
      "no": "三",
      "title": "校勘与句读",
-     "start": 79367,
-     "end": 80738
+     "start": 79402,
+     "end": 80773
     },
     {
      "no": "四",
      "title": "字义",
-     "start": 80738,
-     "end": 82316
+     "start": 80773,
+     "end": 82351
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 82316,
-     "end": 89843
+     "start": 82351,
+     "end": 89878
     },
     {
      "no": "六",
      "title": "篇旨与结构",
-     "start": 89843,
-     "end": 90813
+     "start": 89878,
+     "end": 90848
     },
     {
      "no": "七",
      "title": "义理四论与反证",
-     "start": 90813,
-     "end": 93234
+     "start": 90848,
+     "end": 93269
     },
     {
      "no": "八",
      "title": "管学之辨",
-     "start": 93234,
-     "end": 94497
+     "start": 93269,
+     "end": 94532
     },
     {
      "no": "九",
      "title": "名物与制度",
-     "start": 94497,
-     "end": 95919
+     "start": 94532,
+     "end": 95954
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 95919,
-     "end": 97050
+     "start": 95954,
+     "end": 97085
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 97050,
-     "end": 98174
+     "start": 97085,
+     "end": 98209
     },
     {
      "no": "十二",
      "title": "真伪与晚出",
-     "start": 98174,
-     "end": 99130
+     "start": 98209,
+     "end": 99165
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 99130,
-     "end": 99390
+     "start": 99165,
+     "end": 99425
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 99390,
-     "end": 100340
+     "start": 99425,
+     "end": 100375
     }
    ]
   },
@@ -485,92 +486,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 100340,
-   "full_end": 123732,
+   "full_start": 100375,
+   "full_end": 123767,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 100367,
-     "end": 101696
+     "start": 100402,
+     "end": 101731
     },
     {
      "no": "二",
      "title": "原文（节录）",
-     "start": 101696,
-     "end": 106162
+     "start": 101731,
+     "end": 106197
     },
     {
      "no": "三",
      "title": "校勘与句读",
-     "start": 106162,
-     "end": 107968
+     "start": 106197,
+     "end": 108003
     },
     {
      "no": "四",
      "title": "字义",
-     "start": 107968,
-     "end": 109450
+     "start": 108003,
+     "end": 109485
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 109450,
-     "end": 114108
+     "start": 109485,
+     "end": 114143
     },
     {
      "no": "六",
      "title": "篇旨与结构",
-     "start": 114108,
-     "end": 115219
+     "start": 114143,
+     "end": 115254
     },
     {
      "no": "七",
      "title": "义理四论与反证",
-     "start": 115219,
-     "end": 117401
+     "start": 115254,
+     "end": 117436
     },
     {
      "no": "八",
      "title": "管学之辨",
-     "start": 117401,
-     "end": 118551
+     "start": 117436,
+     "end": 118586
     },
     {
      "no": "九",
      "title": "名物与制度",
-     "start": 118551,
-     "end": 119732
+     "start": 118586,
+     "end": 119767
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 119732,
-     "end": 120734
+     "start": 119767,
+     "end": 120769
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 120734,
-     "end": 121751
+     "start": 120769,
+     "end": 121786
     },
     {
      "no": "十二",
      "title": "真伪与晚出",
-     "start": 121751,
-     "end": 122638
+     "start": 121786,
+     "end": 122673
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 122638,
-     "end": 122896
+     "start": 122673,
+     "end": 122931
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 122896,
-     "end": 123732
+     "start": 122931,
+     "end": 123767
     }
    ]
   },
@@ -594,92 +595,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 123732,
-   "full_end": 150553,
+   "full_start": 123767,
+   "full_end": 150588,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 123759,
-     "end": 125366
+     "start": 123794,
+     "end": 125401
     },
     {
      "no": "二",
      "title": "原文（节录）",
-     "start": 125366,
-     "end": 132004
+     "start": 125401,
+     "end": 132039
     },
     {
      "no": "三",
      "title": "校勘与句读",
-     "start": 132004,
-     "end": 133324
+     "start": 132039,
+     "end": 133359
     },
     {
      "no": "四",
      "title": "字义",
-     "start": 133324,
-     "end": 134700
+     "start": 133359,
+     "end": 134735
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 134700,
-     "end": 141599
+     "start": 134735,
+     "end": 141634
     },
     {
      "no": "六",
      "title": "篇旨与结构",
-     "start": 141599,
-     "end": 142456
+     "start": 141634,
+     "end": 142491
     },
     {
      "no": "七",
      "title": "义理四论与反证",
-     "start": 142456,
-     "end": 144529
+     "start": 142491,
+     "end": 144564
     },
     {
      "no": "八",
      "title": "管学之辨",
-     "start": 144529,
-     "end": 145760
+     "start": 144564,
+     "end": 145795
     },
     {
      "no": "九",
      "title": "名物与制度",
-     "start": 145760,
-     "end": 146634
+     "start": 145795,
+     "end": 146669
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 146634,
-     "end": 147632
+     "start": 146669,
+     "end": 147667
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 147632,
-     "end": 148449
+     "start": 147667,
+     "end": 148484
     },
     {
      "no": "十二",
      "title": "真伪与晚出",
-     "start": 148449,
-     "end": 149388
+     "start": 148484,
+     "end": 149423
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 149388,
-     "end": 149666
+     "start": 149423,
+     "end": 149701
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 149666,
-     "end": 150553
+     "start": 149701,
+     "end": 150588
     }
    ]
   },
@@ -703,92 +704,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 150553,
-   "full_end": 174918,
+   "full_start": 150588,
+   "full_end": 174953,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 150580,
-     "end": 152144
+     "start": 150615,
+     "end": 152179
     },
     {
      "no": "二",
      "title": "原文（节录）",
-     "start": 152144,
-     "end": 158319
+     "start": 152179,
+     "end": 158354
     },
     {
      "no": "三",
      "title": "校勘与句读",
-     "start": 158319,
-     "end": 159708
+     "start": 158354,
+     "end": 159743
     },
     {
      "no": "四",
      "title": "字义",
-     "start": 159708,
-     "end": 160617
+     "start": 159743,
+     "end": 160652
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 160617,
-     "end": 166603
+     "start": 160652,
+     "end": 166638
     },
     {
      "no": "六",
      "title": "篇旨与结构",
-     "start": 166603,
-     "end": 167527
+     "start": 166638,
+     "end": 167562
     },
     {
      "no": "七",
      "title": "义理四论与反证",
-     "start": 167527,
-     "end": 169576
+     "start": 167562,
+     "end": 169611
     },
     {
      "no": "八",
      "title": "管学之辨",
-     "start": 169576,
-     "end": 170524
+     "start": 169611,
+     "end": 170559
     },
     {
      "no": "九",
      "title": "名物与制度",
-     "start": 170524,
-     "end": 171340
+     "start": 170559,
+     "end": 171375
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 171340,
-     "end": 172192
+     "start": 171375,
+     "end": 172227
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 172192,
-     "end": 173054
+     "start": 172227,
+     "end": 173089
     },
     {
      "no": "十二",
      "title": "真伪与晚出",
-     "start": 173054,
-     "end": 173795
+     "start": 173089,
+     "end": 173830
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 173795,
-     "end": 174058
+     "start": 173830,
+     "end": 174093
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 174058,
-     "end": 174918
+     "start": 174093,
+     "end": 174953
     }
    ]
   },
@@ -812,92 +813,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 174918,
-   "full_end": 200605,
+   "full_start": 174953,
+   "full_end": 200640,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 174945,
-     "end": 176354
+     "start": 174980,
+     "end": 176389
     },
     {
      "no": "二",
      "title": "原文（节录）",
-     "start": 176354,
-     "end": 183229
+     "start": 176389,
+     "end": 183264
     },
     {
      "no": "三",
      "title": "校勘与句读",
-     "start": 183229,
-     "end": 184735
+     "start": 183264,
+     "end": 184770
     },
     {
      "no": "四",
      "title": "字义",
-     "start": 184735,
-     "end": 185785
+     "start": 184770,
+     "end": 185820
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 185785,
-     "end": 192501
+     "start": 185820,
+     "end": 192536
     },
     {
      "no": "六",
      "title": "篇旨与结构",
-     "start": 192501,
-     "end": 193190
+     "start": 192536,
+     "end": 193225
     },
     {
      "no": "七",
      "title": "义理四论与反证",
-     "start": 193190,
-     "end": 195084
+     "start": 193225,
+     "end": 195119
     },
     {
      "no": "八",
      "title": "管学之辨",
-     "start": 195084,
-     "end": 195965
+     "start": 195119,
+     "end": 196000
     },
     {
      "no": "九",
      "title": "名物与制度",
-     "start": 195965,
-     "end": 196926
+     "start": 196000,
+     "end": 196961
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 196926,
-     "end": 197797
+     "start": 196961,
+     "end": 197832
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 197797,
-     "end": 198737
+     "start": 197832,
+     "end": 198772
     },
     {
      "no": "十二",
      "title": "真伪与晚出",
-     "start": 198737,
-     "end": 199560
+     "start": 198772,
+     "end": 199595
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 199560,
-     "end": 199826
+     "start": 199595,
+     "end": 199861
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 199826,
-     "end": 200605
+     "start": 199861,
+     "end": 200640
     }
    ]
   },
@@ -921,92 +922,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 200605,
-   "full_end": 218664,
+   "full_start": 200640,
+   "full_end": 218699,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 200632,
-     "end": 201786
+     "start": 200667,
+     "end": 201821
     },
     {
      "no": "二",
      "title": "原文（节录）",
-     "start": 201786,
-     "end": 204764
+     "start": 201821,
+     "end": 204799
     },
     {
      "no": "三",
      "title": "校勘与句读",
-     "start": 204764,
-     "end": 205958
+     "start": 204799,
+     "end": 205993
     },
     {
      "no": "四",
      "title": "字义",
-     "start": 205958,
-     "end": 207089
+     "start": 205993,
+     "end": 207124
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 207089,
-     "end": 210184
+     "start": 207124,
+     "end": 210219
     },
     {
      "no": "六",
      "title": "篇旨与结构",
-     "start": 210184,
-     "end": 211214
+     "start": 210219,
+     "end": 211249
     },
     {
      "no": "七",
      "title": "义理四论与反证",
-     "start": 211214,
-     "end": 213208
+     "start": 211249,
+     "end": 213243
     },
     {
      "no": "八",
      "title": "管学之辨",
-     "start": 213208,
-     "end": 214246
+     "start": 213243,
+     "end": 214281
     },
     {
      "no": "九",
      "title": "名物与制度",
-     "start": 214246,
-     "end": 215063
+     "start": 214281,
+     "end": 215098
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 215063,
-     "end": 215883
+     "start": 215098,
+     "end": 215918
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 215883,
-     "end": 216748
+     "start": 215918,
+     "end": 216783
     },
     {
      "no": "十二",
      "title": "真伪与晚出",
-     "start": 216748,
-     "end": 217496
+     "start": 216783,
+     "end": 217531
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 217496,
-     "end": 217747
+     "start": 217531,
+     "end": 217782
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 217747,
-     "end": 218664
+     "start": 217782,
+     "end": 218699
     }
    ]
   },
@@ -1030,92 +1031,201 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 218664,
-   "full_end": 240488,
+   "full_start": 218699,
+   "full_end": 240523,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 218691,
-     "end": 220219
+     "start": 218726,
+     "end": 220254
     },
     {
      "no": "二",
      "title": "原文（节录）",
-     "start": 220219,
-     "end": 225144
+     "start": 220254,
+     "end": 225179
     },
     {
      "no": "三",
      "title": "校勘与句读",
-     "start": 225144,
-     "end": 226345
+     "start": 225179,
+     "end": 226380
     },
     {
      "no": "四",
      "title": "字义",
-     "start": 226345,
-     "end": 227206
+     "start": 226380,
+     "end": 227241
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 227206,
-     "end": 232047
+     "start": 227241,
+     "end": 232082
     },
     {
      "no": "六",
      "title": "篇旨与结构",
-     "start": 232047,
-     "end": 233113
+     "start": 232082,
+     "end": 233148
     },
     {
      "no": "七",
      "title": "义理四论与反证",
-     "start": 233113,
-     "end": 234912
+     "start": 233148,
+     "end": 234947
     },
     {
      "no": "八",
      "title": "管学之辨",
-     "start": 234912,
-     "end": 236236
+     "start": 234947,
+     "end": 236271
     },
     {
      "no": "九",
      "title": "名物与制度",
-     "start": 236236,
-     "end": 236911
+     "start": 236271,
+     "end": 236946
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 236911,
-     "end": 237739
+     "start": 236946,
+     "end": 237774
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 237739,
-     "end": 238657
+     "start": 237774,
+     "end": 238692
     },
     {
      "no": "十二",
      "title": "真伪与晚出",
-     "start": 238657,
-     "end": 239395
+     "start": 238692,
+     "end": 239430
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 239395,
-     "end": 239610
+     "start": 239430,
+     "end": 239645
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 239610,
-     "end": 240488
+     "start": 239645,
+     "end": 240523
+    }
+   ]
+  },
+  {
+   "id": "GZ011",
+   "slug": "gz011",
+   "pian": "卷三",
+   "pian_no": 3,
+   "zhang_no": 1,
+   "title": "卷三·大匡",
+   "section_count": 14,
+   "题目": "",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ011.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ011.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-guanzi/ch/gz011.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/docs/ch/gz011.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-guanzi/fig/gz011a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/docs/fig/gz011a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-guanzi/assets/fig/gz011b-san-bian-ru-xiang.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/assets/fig/gz011b-san-bian-ru-xiang.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 240523,
+   "full_end": 261930,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 240550,
+     "end": 241959
+    },
+    {
+     "no": "二",
+     "title": "原文（节录）",
+     "start": 241959,
+     "end": 246891
+    },
+    {
+     "no": "三",
+     "title": "校勘与句读",
+     "start": 246891,
+     "end": 248197
+    },
+    {
+     "no": "四",
+     "title": "字义",
+     "start": 248197,
+     "end": 248818
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 248818,
+     "end": 253439
+    },
+    {
+     "no": "六",
+     "title": "篇旨与结构",
+     "start": 253439,
+     "end": 254503
+    },
+    {
+     "no": "七",
+     "title": "义理四论与反证",
+     "start": 254503,
+     "end": 256423
+    },
+    {
+     "no": "八",
+     "title": "管学之辨",
+     "start": 256423,
+     "end": 257635
+    },
+    {
+     "no": "九",
+     "title": "名物与制度",
+     "start": 257635,
+     "end": 258277
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 258277,
+     "end": 259036
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 259036,
+     "end": 259975
+    },
+    {
+     "no": "十二",
+     "title": "真伪与晚出",
+     "start": 259975,
+     "end": 260753
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 260753,
+     "end": 261010
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 261010,
+     "end": 261930
     }
    ]
   }

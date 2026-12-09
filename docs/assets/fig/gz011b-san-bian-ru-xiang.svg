@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">大匡：三辨入相</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">不让事·不死一纠·必霸而后相；三次辨，一次比一次重</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一　出不出</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">持社稷者不让事</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二　死不死</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">界在社稷非在一人</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三　霸不霸</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">无目标则无政治</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">三辨之后，管子乃入相</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">鲍叔辞傅，管仲劝出 —— 鼎三足，去一不立</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">召忽自刎，管仲不死 —— 死者成行，生者成名</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">桓公「不敢至大」，管仲辞相而出</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">公汗出曰「勿已，其勉霸乎」——乃受相</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">判语</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">召忽之死贤其生</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">管仲之生贤其死</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">首谏</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">与其厚于兵</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">不如厚于人</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">死节之界：社稷破、宗庙灭、祭祀绝，则死；非此三者，则生。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">君霸王，社稷定</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ011 · 卷三 内言 · 大匡第十八</text>
+</svg>
