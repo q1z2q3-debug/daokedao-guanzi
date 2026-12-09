@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ001.md … GZ053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-guanzi/book.html
-- 版本：v0.1.28；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.29；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
