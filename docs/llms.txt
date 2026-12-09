@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ001.md … GZ053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-guanzi/book.html
-- 版本：v0.1.24；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.25；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -63,6 +63,7 @@
 - GZ018 卷四·水地— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ018.md
 - GZ019 卷四·任法— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ019.md
 
-### 卷五（1 章）
+### 卷五（2 章）
 
 - GZ020 卷五·明法— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ020.md
+- GZ021 卷五·内业— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ021.md

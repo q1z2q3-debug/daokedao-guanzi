@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">内业：一精四名</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">一精四名，气无不在；心本自足，失在七情</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一　四名</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">五谷·列星·鬼神·圣人</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二　四喻</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">登天·入渊·在海·在己</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三　不用强</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">安以德·迎以音</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">同一个精，位置不同名字四变</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">下生五谷，上为列星，流为鬼神，藏为圣人</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">不可止以力，而可安以德；不可呼以声，而可迎以音</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">凡心之刑，自充自盈，自生自成</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">其所以失之，必以忧乐喜怒欲利</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">加法</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">自充自盈</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">修养是「返」，不是「加」</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">次第</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">心静→气理→道止</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">三步不可颠倒</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">人之所失以死，所得以生；事之所失以败，所得以成。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">心静气理，道乃可止</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ021 · 卷五 区言 · 内业第四十九</text>
+</svg>
