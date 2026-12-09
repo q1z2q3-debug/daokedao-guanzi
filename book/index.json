@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之管子",
- "version": "0.1.3",
- "count": 3,
+ "version": "0.1.4",
+ "count": 4,
  "total": 24,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/FULL.md",
- "full_bytes": 70936,
- "section_total": 42,
+ "full_bytes": 100302,
+ "section_total": 56,
  "sections": [
   "章旨",
   "原文",
@@ -25,7 +25,7 @@
   "少年读"
  ],
  "pian": {
-  "卷一": 3
+  "卷一": 4
  },
  "chapters": [
   {
@@ -352,6 +352,115 @@
      "title": "少年读",
      "start": 70007,
      "end": 70936
+    }
+   ]
+  },
+  {
+   "id": "GZ004",
+   "slug": "gz004",
+   "pian": "卷一",
+   "pian_no": 1,
+   "zhang_no": 1,
+   "title": "卷一·立政",
+   "section_count": 14,
+   "题目": "",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ004.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ004.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-guanzi/ch/gz004.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/docs/ch/gz004.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-guanzi/fig/gz004a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/docs/fig/gz004a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-guanzi/assets/fig/gz004b-san-ben-si-gu.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/assets/fig/gz004b-san-ben-si-gu.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 70936,
+   "full_end": 100302,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 70963,
+     "end": 72318
+    },
+    {
+     "no": "二",
+     "title": "原文（节录）",
+     "start": 72318,
+     "end": 79329
+    },
+    {
+     "no": "三",
+     "title": "校勘与句读",
+     "start": 79329,
+     "end": 80700
+    },
+    {
+     "no": "四",
+     "title": "字义",
+     "start": 80700,
+     "end": 82278
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 82278,
+     "end": 89805
+    },
+    {
+     "no": "六",
+     "title": "篇旨与结构",
+     "start": 89805,
+     "end": 90775
+    },
+    {
+     "no": "七",
+     "title": "义理四论与反证",
+     "start": 90775,
+     "end": 93196
+    },
+    {
+     "no": "八",
+     "title": "管学之辨",
+     "start": 93196,
+     "end": 94459
+    },
+    {
+     "no": "九",
+     "title": "名物与制度",
+     "start": 94459,
+     "end": 95881
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 95881,
+     "end": 97012
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 97012,
+     "end": 98136
+    },
+    {
+     "no": "十二",
+     "title": "真伪与晚出",
+     "start": 98136,
+     "end": 99092
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 99092,
+     "end": 99352
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 99352,
+     "end": 100302
     }
    ]
   }
