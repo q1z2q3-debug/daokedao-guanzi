@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ001.md … GZ053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-guanzi/book.html
-- 版本：v0.1.15；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.16；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -48,8 +48,9 @@
 - GZ009 卷二·法禁— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ009.md
 - GZ010 卷二·重令— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ010.md
 
-### 卷三（3 章）
+### 卷三（4 章）
 
 - GZ011 卷三·大匡— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ011.md
 - GZ012 卷三·小匡— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ012.md
 - GZ013 卷三·霸言— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ013.md
+- GZ014 卷三·戒— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ014.md

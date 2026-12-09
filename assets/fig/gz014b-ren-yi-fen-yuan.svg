@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">戒：仁从中出，义从外作</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">前五段「建」，后三段「拆」；三句「君必去之」，连起最强与最惨</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一　游夕</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">不食民·不忘返</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二　仁义</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">仁内生·义外立</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三　遗言</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">三狗必去·隰朋可相</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">八段：建与拆</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">春出察农谓之游，秋出补不足谓之夕</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">任之重莫如身，涂之畏莫如口，期之远莫如年</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">老弱勿刑，参宥而后弊 —— 三匡天子而九合诸侯</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">公死七日不敛，九月不葬 —— 人治之极限</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">不可为政</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">好善而恶恶已甚</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">见一恶终身不忘</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">可为政</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">以善养人，非以善胜人</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">动必量力，举必量技</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">一个人若连最该爱的都不爱，他「爱你」的那份爱，必另有标的。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">仁从中出，义从外作</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ014 · 卷三 内言 · 戒第二十六</text>
+</svg>
