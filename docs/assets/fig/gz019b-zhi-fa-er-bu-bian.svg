@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">任法：置法而不变</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">圣君任法而不任智，任公而不任私；垂拱而天下治</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一　四任</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">法·数·公·大道</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二　二恒</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">明法固守·禁私收使</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三　三法</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">君生·臣守·民法</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">从「逸」到「因」的倒推</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">任法而不任智，任数而不任说，任公而不任私</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">尧：引之而来，推之而往；黄帝：不引而来，不推而往</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">置法而不变，使民安其法者也</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">仁义礼乐者，皆出于法 —— 先圣所以一民</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">垂拱</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">不思不虑，垂拱而治</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">法治给人的自由</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">三法</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">生法·守法·法于法</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">皆从法则大治</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">法之敌不是「不法」，是「私」：私入一门，法即虚设。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">君臣上下贵贱皆从法，此谓大治</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ019 · 卷四 区言 · 任法第四十五</text>
+</svg>
