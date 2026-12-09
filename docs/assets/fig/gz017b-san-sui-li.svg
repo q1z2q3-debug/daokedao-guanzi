@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">白心：虽利不取</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">非吾仪不为，非吾当不行，非吾道不取；名正法备，则圣人无事</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一　四宝</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">靖·时·政·和</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二　三不</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">虽利不为不行不取</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三　天法</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">不为一物枉其时</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">己之度 → 天之度 → 治之度</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">以靖为宗，以时为宝，以政为仪，和则能久</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">非吾仪虽利不为；非吾当虽利不行；非吾道虽利不取</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">天不为一物枉其时，君不为一人枉其法</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">静身以待之，物至而名自治之</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">名正</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">名正法备</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">则圣人无事</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">宽局</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">大者宽，小者局</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">物有余有不足</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">知其象则索其形，缘其理则知其情，索其端则知其名。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">随变断事，知时以为度</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ017 · 卷四 短语 · 白心第三十八</text>
+</svg>
