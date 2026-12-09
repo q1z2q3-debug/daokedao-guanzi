@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">明法：四亡与三器</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">主道明则治，臣术胜则乱；法不立，则四亡生</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一　四亡</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">灭·拥·塞·侵</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二　三器</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">法度·权衡·寻丈</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三　解法</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">使法择人·量功</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">四亡皆是「通路」的病</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">令求不出谓之灭，出而道留谓之拥</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">下情求不上通谓之塞，下情上而道止谓之侵</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">不可巧以诈伪，不可欺以轻重，不可差以长短</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">使法择人，不自举；使法量功，不自度</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">誉害</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">交众者誉多</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">忠臣死于非罪，邪臣起于非功</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">国无人</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">十至私门，一至庭</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">非无臣，是无任国之人</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">法不是道理，是器具：器具之功，在使巧者无所施。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">以法治国，则举措而已</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ020 · 卷五 区言 · 明法第四十六</text>
+</svg>
