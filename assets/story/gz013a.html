@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 霸与王</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　GUANZI</div>
+    <h1>霸与王</h1>
+    <div class="sub">GZ013　卷三 内言　政治哲学｜经文见《管子·霸言第二十三》；丰国为霸，兼正之国为王国</div>
+  </div>
+<div class="meta"><div><b>时</b><span>战国·稷下</span></div><div><b>地</b><span>齐</span></div><div><b>体</b><span>五段·形人权时满</span></div><div><b>眼</b><span>丰国·正人·辅时·三满</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>一　霸王之形</h2><span class="when">第一节</span></div>
+  <div class="scene">
+    <p>象天则地，化人易代，创制天下，等列诸侯，宾属四海，时匡天下——八事为形。</p>
+    <p>大国小之、曲国正之、强国弱之、重国轻之；乱国并之，暴国残之。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「夫丰国之谓霸，兼正之国之谓王。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>霸是厚己，王是正人——最干净的一组界标。</div>
+  <div class="src"><b>史源</b>《管子·霸言》第一节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>二　权与人</h2><span class="when">第二节</span></div>
+  <div class="scene">
+    <p>欲用天下之权，必先布德诸侯：有所取，有所与，有所诎，有所信。</p>
+    <p>兵幸于权，权幸于地；争天下者，必先争人。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「明大数者得人，审小计者失人。得天下之众者王，得其半者霸。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>权的根在地，权的门在人——明大数者得人。</div>
+  <div class="src"><b>史源</b>《管子·霸言》第二节</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>三　轻重之辨</h2><span class="when">第三节</span></div>
+  <div class="scene">
+    <p>明王所轻者马与玉，所重者政与军。</p>
+    <p>亡主反之：轻予人政而重予人马，轻予人军而重与人玉，重宫门之营而轻四境之守。</p>
+    <div class="step">
+      <div><em>重</em>政与军</div>
+      <div><em>轻</em>马与玉</div>
+      <div><em>亡征</em>重宫门·轻四境</div>
+    </div>
+  </div>
+  <div class="effect"><b>后果</b>轻重的次序，就是存亡的次序。</div>
+  <div class="src"><b>史源</b>《管子·霸言》第三节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四　辅时与备</h2><span class="when">第四节</span></div>
+  <div class="scene">
+    <p>权者神圣之所资，独明者天下之利器，独断者微密之营垒。</p>
+    <p>圣人能辅时，不能违时；知者善谋，不如当时；精时者，日少而功多。</p>
+    <p>务具其备，而慎守其时；以备待时，以时兴事，时至而举兵。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「谋无主则困，事无备则废。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>顺时的前提是备：无备而顺时是随波，有备而顺时是乘势。</div>
+  <div class="src"><b>史源</b>《管子·霸言》第四节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>五　三守与三满</h2><span class="when">第五节</span></div>
+  <div class="scene">
+    <p>观国者观君，观军者观将，观备者观野；三守既失，国非其国。</p>
+    <p>地大而不为曰土满，人众而不理曰人满，兵威而不止曰武满。</p>
+    <p>六复：大而不为复小，强而不理复弱，富而骄肆复贫。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「地大而不耕，非其地也；卿贵而不臣，非其卿也；人众而不亲，非其人也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「满」不是足，是胀：长得比用得快，就叫满。</div>
+  <div class="src"><b>史源</b>《管子·霸言》第五节</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 该是什么样→靠什么→轻重→何时→怎么烂</div><div class="tl-track"><div class="tl-item"><em>一</em><span>形</span></div><div class="tl-item"><em>二</em><span>权人</span></div><div class="tl-item"><em>三</em><span>轻重</span></div><div class="tl-item"><em>四</em><span>辅时</span></div><div class="tl-item"><em>五</em><span>三满</span></div></div></div>
+<div class="after"><b>余波</b><p>全篇从「形」（格局）写到「人」，写到「时」，最后写到「满」（虚胖）。最精的两句：「丰国之谓霸，兼正之国之谓王」「圣人能辅时，不能违时」。三满之说尤狠——地大而不为、人众而不理、兵威而不止，三种「满」都是「量浮于用」。</p></div>
+<div class="howto"><b>读法</b><ol><li>「丰国为霸」可当一句组织格言：先做实自己，再谈影响别人。</li><li>布德诸侯四字（取、与、诎、信）可当一套「对外关系四动作」：有给有取，有屈有伸。</li><li>「明大数者得人，审小计者失人」：算大账的人聚人，算小账的人散人。</li><li>「辅时」当二字记：不造时、不违时、只辅时。备好再等，等到就动。</li><li>三满自查：我的规模、编制、预算，哪一项「长得比用得快」？</li><li>六复自查：我现在的六样「大」，各有哪一条「不为/不理/无礼/凌节/骄肆」在悄悄生出来？</li></ol></div>
+  <div class="foot">本书按：此篇为全书「霸论」的最高抽象；「丰国为霸，兼正之国为王」一组界标，可与《孟子》「以力假仁者霸」对读。　润泽说 道可道之管子 · GZ013</div>
+</div>
+</body>
+</html>
