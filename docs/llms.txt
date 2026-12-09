@@ -4,7 +4,7 @@
 
 ## 怎么取（先读这四条再动手）
 
-1. 通读：读 `FULL.md`（约 0.0 MB；章 `##`、节 `###`，可按 index 的字节偏移定点切）。
+1. 通读：读 `FULL.md`（约 0.1 MB；章 `##`、节 `###`，可按 index 的字节偏移定点切）。
 2. 取单节：`index.json` 的 `chapters[i].sections_index[j]` 给 `start/end`（UTF-8 字节），对 `FULL.md` 切一刀即得「某篇第九节」，不必吞整篇。
 
 3. 定点核查／引用：读 `index.json`，按 id 取 `md_raw`（纯 ASCII 名，图以链接给出）；回链分两种：机读取文本走 raw（`md_raw`/`page_raw_html`/`fig_raw_svg`，纯文本、跨环境稳）；人要看图必须走 Pages（`story`/`fig`）——raw 的 html/svg 以 text/plain 返回，打开是源码不是画面。
@@ -27,12 +27,13 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ001.md … GZ053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-guanzi/book.html
-- 版本：v0.1.2；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.3；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
 
-### 卷一（2 章）
+### 卷一（3 章）
 
 - GZ001 卷一·牧民— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ001.md
 - GZ002 卷一·形势— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ002.md
+- GZ003 卷一·权修— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ003.md
