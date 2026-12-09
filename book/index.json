@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之管子",
- "version": "0.1.26",
- "count": 22,
+ "version": "0.1.27",
+ "count": 23,
  "total": 24,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/FULL.md",
- "full_bytes": 462375,
- "section_total": 308,
+ "full_bytes": 479698,
+ "section_total": 322,
  "sections": [
   "章旨",
   "原文",
@@ -29,7 +29,7 @@
   "卷二": 4,
   "卷三": 4,
   "卷四": 5,
-  "卷五": 3
+  "卷五": 4
  },
  "chapters": [
   {
@@ -2327,7 +2327,7 @@
    "pian": "卷五",
    "pian_no": 5,
    "zhang_no": 1,
-   "title": "卷五·七臣七主",
+   "title": "卷五·七主七臣",
    "section_count": 14,
    "题目": "",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ022.md",
@@ -2427,6 +2427,115 @@
      "title": "少年读",
      "start": 461572,
      "end": 462375
+    }
+   ]
+  },
+  {
+   "id": "GZ023",
+   "slug": "gz023",
+   "pian": "卷五",
+   "pian_no": 5,
+   "zhang_no": 1,
+   "title": "卷五·国蓄",
+   "section_count": 14,
+   "题目": "",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ023.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ023.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-guanzi/ch/gz023.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/docs/ch/gz023.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-guanzi/fig/gz023a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/docs/fig/gz023a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-guanzi/assets/fig/gz023b-yi-kong-si-zao.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/assets/fig/gz023b-yi-kong-si-zao.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 462375,
+   "full_end": 479698,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 462402,
+     "end": 464729
+    },
+    {
+     "no": "二",
+     "title": "原文（节录）",
+     "start": 464729,
+     "end": 467635
+    },
+    {
+     "no": "三",
+     "title": "校勘与句读",
+     "start": 467635,
+     "end": 469679
+    },
+    {
+     "no": "四",
+     "title": "字义",
+     "start": 469679,
+     "end": 470158
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 470158,
+     "end": 472794
+    },
+    {
+     "no": "六",
+     "title": "篇旨与结构",
+     "start": 472794,
+     "end": 473399
+    },
+    {
+     "no": "七",
+     "title": "义理四论与反证",
+     "start": 473399,
+     "end": 475202
+    },
+    {
+     "no": "八",
+     "title": "管学之辨",
+     "start": 475202,
+     "end": 476105
+    },
+    {
+     "no": "九",
+     "title": "名物与制度",
+     "start": 476105,
+     "end": 476459
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 476459,
+     "end": 477240
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 477240,
+     "end": 477916
+    },
+    {
+     "no": "十二",
+     "title": "真伪与晚出",
+     "start": 477916,
+     "end": 478588
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 478588,
+     "end": 478847
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 478847,
+     "end": 479698
     }
    ]
   }
