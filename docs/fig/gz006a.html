@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 七法七喻</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　GUANZI</div>
+    <h1>七法七喻</h1>
+    <div class="sub">GZ006　卷一 经言　论说体｜经文见《管子·七法第六》，七法为则、象、法、化、决塞、心术、计数</div>
+  </div>
+<div class="meta"><div><b>时</b><span>战国·稷下</span></div><div><b>地</b><span>齐</span></div><div><b>体</b><span>七节·七法</span></div><div><b>眼</b><span>器·数·理·分</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>四级阶梯</h2><span class="when">第一至二节</span></div>
+  <div class="scene">
+    <p>治民有器，为兵有数，胜敌国有理，正天下有分——四级递进，缺一级则上一级不立。</p>
+    <p>开篇先否四种「判断失效」：言是而不能立、言非而不能废、有功而不能赏、有罪而不能诛。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「形势器械具四者备，治矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>判断是第一步，器械是第二步：只有判断而无器械，仍不算治。</div>
+  <div class="src"><b>史源</b>《管子·七法》第一至二节</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>七法定义</h2><span class="when">第三节</span></div>
+  <div class="scene">
+    <p>则：根天地之气、寒暑之和、水土之性，皆有均而未尝变。</p>
+    <p>象：义、名、时、似、类、比、状。法：尺寸、绳墨、规矩、衡石、斗斛、角量。</p>
+    <p>化：渐、顺、靡、久、服、习。决塞：予夺、险易、利害、难易、开闭、杀生。</p>
+    <p>心术：实、诚、厚、施、度、恕。计数：刚柔、轻重、大小、实虚、远近、多少。</p>
+    <div class="step">
+      <div><em>则象法</em>知常·辨形·立准</div>
+      <div><em>化决塞</em>渐变·开关</div>
+      <div><em>心术计数</em>诚意·筹算</div>
+    </div>
+  </div>
+  <div class="effect"><b>后果</b>七者非七件并列之事，而是七种工具：三样定标，两样变速，两样定量。</div>
+  <div class="src"><b>史源</b>《管子·七法》第三节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>七喻：不明则如…</h2><span class="when">第四节</span></div>
+  <div class="scene">
+    <p>不明于则而欲出号令，犹立朝夕于铉均之上；不明于象而欲论材审用，犹绝长续短。</p>
+    <p>不明于化而欲变俗易教，犹朝揉轮而夕欲乘车；不明于计数而欲举大事，犹无舟楫而欲经水险。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「不明于化，而欲变俗易教，犹朝揉轮而夕欲乘车。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>七喻之中，「朝揉轮而夕欲乘车」最狠：化是最慢的一法，也是最不可省的一法。</div>
+  <div class="src"><b>史源</b>《管子·七法》第四节</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>四伤：内溃之链</h2><span class="when">第五至六节</span></div>
+  <div class="scene">
+    <p>百匿伤上威，奸吏伤官法，奸民伤俗教，贼盗伤国众。</p>
+    <p>于是有链：威伤则重在下→令不行；法伤则货上流→官徒毁；众伤则民不安居→地不辟→六畜不育→国贫→兵弱→战不胜→国不安。</p>
+    <div class="step">
+      <div><em>常令不审</em>百匿胜</div>
+      <div><em>官爵不审</em>奸吏胜</div>
+      <div><em>符籍不审</em>奸民胜</div>
+      <div><em>刑法不审</em>盗贼胜</div>
+    </div>
+  </div>
+  <div class="effect"><b>后果</b>四伤之链是一条完整的因果：从一条不审的常令，推到国之不安。</div>
+  <div class="src"><b>史源</b>《管子·七法》第五至六节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>四句优先级与八无敌</h2><span class="when">第七节</span></div>
+  <div class="scene">
+    <p>令贵于宝，社稷戚于亲，法爱于人，威重于爵禄——四句是价值排序表。</p>
+    <p>为兵之数八：聚财、论工、制器、选士、政教、服习、遍知天下、明于机数。兵未出境，而无敌者八。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「不礼不胜天下，不义不胜人。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>八者层层「盖天下」，一环不足则全链断——胜负在出境之前已定大半。</div>
+  <div class="src"><b>史源</b>《管子·七法》第七节</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 由判入备</div><div class="tl-track"><div class="tl-item"><em>一</em><span>四级阶梯</span></div><div class="tl-item"><em>二</em><span>七法定义</span></div><div class="tl-item"><em>三</em><span>七喻</span></div><div class="tl-item"><em>四</em><span>四伤</span></div><div class="tl-item"><em>五</em><span>八无敌</span></div></div></div>
+<div class="after"><b>余波</b><p>《七法》七节，先立四级阶梯（器、数、理、分），再给七件工具，再讲七种「不明则败」，末以四伤与八无敌收。它读起来像一部工程手册，其实是一部「失败学」：七喻皆是败相，四伤皆是败链。懂得怎么败，才知道怎么成。</p></div>
+<div class="howto"><b>读法</b><ol><li>七法不必全记，只记三组：则象法（定标）、化决塞（变速）、心术计数（定量）。</li><li>七喻当镜子照：哪一句最像你所在组织的现状？「朝揉轮而夕欲乘车」是不是最常见的一种？</li><li>四伤之链从「常令不审」起，走到「国不安」止。数一数中间有几环？断在哪一环最容易？</li><li>八无敌自问：财、工、器、士、教、习、知天下、机数——我这一边，哪一环最薄？</li></ol></div>
+  <div class="foot">本书按：此篇为《管子》方法论总纲，「令贵于宝」四句是其价值观之骨。　润泽说 道可道之管子 · GZ006</div>
+</div>
+</body>
+</html>
