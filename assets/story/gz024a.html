@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 十二问答</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　GUANZI</div>
+    <h1>十二问答</h1>
+    <div class="sub">GZ024　卷五 轻重｜经文见《管子·轻重甲第八十》节录；全书末格</div>
+  </div>
+<div class="meta"><div><b>时</b><span>战国中晚期</span></div><div><b>地</b><span>齐·轻重家</span></div><div><b>体</b><span>十二问答</span></div><div><b>眼</b><span>轻重无数·来财致民·五战·阴王之业·守在仓廪</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>一　轻重无数</h2><span class="when">开篇</span></div>
+  <div class="scene">
+    <p>桓公曰：轻重有数乎？</p>
+    <p>管子对曰：轻重无数，物发而应之，闻声而乘之。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「为国不能来天下之财，致天下之民，则国不可成。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>八个字定下全部轻重之术的方法论：术无定式，本有定守。</div>
+  <div class="src"><b>史源</b>《管子·轻重甲》第一节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>二　来天下之财</h2><span class="when">第二节</span></div>
+  <div class="scene">
+    <p>桀无天下忧，饰妇女钟鼓之乐。</p>
+    <p>伊尹以薄之游女工文绣纂组，一纯得粟百钟于桀之国。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「故伊尹得其粟而夺之流。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一匹刺绣换百钟粟：把敌国的粮，用「物」换走。</div>
+  <div class="src"><b>史源</b>《管子·轻重甲》第二节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>三　致天下之民</h2><span class="when">第三节</span></div>
+  <div class="scene">
+    <p>饥者得食，寒者得衣，死者得葬，不资者得振。</p>
+    <p>使州有一掌，里有积五窌。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「则天下之归我者若流水。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>四个「得」，换来「归我若流水」——全书最温柔的一段治国术。</div>
+  <div class="src"><b>史源</b>《管子·轻重甲》第三节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四　汤兼桀之天下</h2><span class="when">第四至五节</span></div>
+  <div class="scene">
+    <p>桀冬不为杠，夏不束柎，以观冻溺；弛牝虎充市，以观其惊骇。</p>
+    <p>至汤则不然：夷兢而积粟，饥者食之，寒者衣之，不资者振之。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「天下归汤若流水。此桀之所以失其天下也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>同一个七十里，一以观人受苦为乐，一以救人饥寒为务。</div>
+  <div class="src"><b>史源</b>《管子·轻重甲》第四至五节</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">05</span><h2>五　五战而至于兵</h2><span class="when">第六节</span></div>
+  <div class="scene">
+    <p>请问用兵奈何？</p>
+    <p>请战衡，战准，战流，战权，战势——五战而至于兵。</p>
+    <div class="step">
+      <div><em>衡</em>平价</div>
+      <div><em>准</em>平准</div>
+      <div><em>流</em>通流</div>
+      <div><em>权</em>权变</div>
+      <div><em>势</em>乘势</div>
+    </div>
+  </div>
+  <div class="effect"><b>后果</b>真正的战场不在原野，在衡、准、流、权、势五处。</div>
+  <div class="src"><b>史源</b>《管子·轻重甲》第六节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>六　四十倍之粟</h2><span class="when">第七节</span></div>
+  <div class="scene">
+    <p>缟素而就士室，朝功臣世家、积余藏羡之家，以平贾取其粟。</p>
+    <p>国粟之贾坐长而四十倍，出之以振孤寡。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「士非好战而轻死，轻重之分使然也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>激励结构决定行为；但前面还有四字：缟素亲至。利动其外，礼动其内。</div>
+  <div class="src"><b>史源</b>《管子·轻重甲》第七节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>七　阴王之业</h2><span class="when">第九节</span></div>
+  <div class="scene">
+    <p>楚有汝汉之黄金，齐有渠展之盐，燕有辽东之煮，此阴王之国也。</p>
+    <p>煮海为盐，成正三万六千钟；粜之梁赵宋卫濮阳，得金万一千余斤。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「运金之重以衡万物，尽归于君。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不战而王：以独占资源制天下，谓之「阴」。</div>
+  <div class="src"><b>史源</b>《管子·轻重甲》第九节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>八　守在仓廪</h2><span class="when">末数节</span></div>
+  <div class="scene">
+    <p>一农不耕，民或为之饥；一女不织，民或为之寒。</p>
+    <p>国多财则远者来，地辟举则民留处；仓廪实则知礼节，衣食足则知荣辱。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「务在四时，守在仓廪。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>与 GZ001《牧民》首句同文——二十四格走一圈，末格回到开篇。</div>
+  <div class="src"><b>史源</b>《管子·轻重甲》末数节</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 十二问答只答两问：如何来财、如何致民</div><div class="tl-track"><div class="tl-item"><em>一</em><span>无数</span></div><div class="tl-item"><em>二</em><span>来财</span></div><div class="tl-item"><em>三</em><span>致民</span></div><div class="tl-item"><em>四</em><span>汤桀</span></div><div class="tl-item"><em>五</em><span>五战</span></div><div class="tl-item"><em>六</em><span>四十倍</span></div><div class="tl-item"><em>七</em><span>阴王</span></div><div class="tl-item"><em>八</em><span>仓廪</span></div></div></div>
+<div class="after"><b>余波</b><p>轻重无数，物发而应之；来财以致物易，致民以四得聚；五战不在原野而在衡准流权势；四十倍之粟使士轻死；阴王之业以盐金制天下；末归八字——务在四时，守在仓廪。全书二十四格，此处与第一格合。</p></div>
+<div class="howto"><b>读法</b><ol><li>「轻重无数，物发而应之」可当一句方法论：没有永远管用的模型，只有随时应物的判断。</li><li>「来财、致民」可当两条组织功课：有真东西可换，有真保障可依。</li><li>四得可当一张底线清单：饿有食、寒有衣、死有葬、难有助。</li><li>「五战而至于兵」可当一句提醒：真正的胜负，多在开战之前就分完了。</li><li>「士非好战而轻死，轻重之分使然」——激励结构决定行为；但别忘前面的「缟素亲至」。</li><li>「务在四时，守在仓廪」八个字，是全书最朴素也最硬的一条国纲。</li></ol></div>
+  <div class="foot">本书按：此篇为轻重甲篇，十二问答最完整；末段「仓廪实则知礼节」与首格《牧民》同文，为全书首尾之合。　润泽说 道可道之管子 · GZ024</div>
+</div>
+</body>
+</html>
