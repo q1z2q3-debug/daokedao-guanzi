@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ001.md … GZ053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-guanzi/book.html
-- 版本：v0.1.9；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.10；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -41,7 +41,8 @@
 - GZ005 卷一·乘马— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ005.md
 - GZ006 卷一·七法— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ006.md
 
-### 卷二（2 章）
+### 卷二（3 章）
 
 - GZ007 卷二·五辅— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ007.md
 - GZ008 卷二·八观— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ008.md
+- GZ009 卷二·法禁— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-guanzi/main/book/ascii/GZ009.md
