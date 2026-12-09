@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">君臣上：一与分</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">君不言其中，臣不言其外；兼而一之，分而职之</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一　言之边界</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">君言道·臣言事</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二　职之两分</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">吏任事·人任教</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三　统合</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">兼而一之·分而职之</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">四段：三段分，末段合</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">君修官上之道，不言其中；臣比官中之事，不言其外</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">人啬夫任教：教在百姓，论在不挠，赏在信诚</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">吏啬夫任事：以事为正，不以私论</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">赏而民不慕，罚而民不疾 —— 上有明法，下有常事</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">三常</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">天象·地形·人礼</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">一设而不更</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">六评</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">君明·相信·五官肃</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">士廉·农愚·商工愿</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">上之畜下不妄，而下之事上不虚——上明下审，上下同德。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">兼而一之，分而职之</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ015 · 卷四 短语 · 君臣上第三十</text>
+</svg>
