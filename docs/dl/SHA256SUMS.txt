@@ -1,2 +1,3 @@
-738d601ef725ad987ef8971eed1d50a248dde0e945b4f5e66f0f296de4f3d9ef  daokedao-guanzi.apk
+bfad4eb8f5fd346f78ee3ea9de9eac672a1170902030607e820d40a4b71afc04  daokedao-guanzi.apk
 738d601ef725ad987ef8971eed1d50a248dde0e945b4f5e66f0f296de4f3d9ef  daokedao-guanzi-v0.1.29.apk
+bfad4eb8f5fd346f78ee3ea9de9eac672a1170902030607e820d40a4b71afc04  daokedao-guanzi-v0.1.30.apk
