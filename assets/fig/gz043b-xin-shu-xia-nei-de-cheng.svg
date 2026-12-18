@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">心术下：内德专一</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">形正饰德，万物毕得；专意一心，治心乃所以治国</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">正形饰德</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">万物毕得</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">专意一心</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">耳目端知远</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">裁物不使</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">与日同光</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">疏义四目</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">无以物乱官，毋以官乱心</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">思之思之，鬼神教之，精气之极</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">心安是国安，心治是国治</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">金心在中，善气迎人亲如弟兄</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">私者乱天下</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">圣人若天无私覆，若地无私载</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">官货两忘，是谓内德</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">货刑为末</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">明王爱天下可附，暴王恶天下可离</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">爱恶之本在心，货刑皆末</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">心术下篇，内德之旨，与心术上虚静相发</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">内德积于心而后万物毕得，专一正静，治心即所以治国</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ043 · 心术下</text>
+</svg>

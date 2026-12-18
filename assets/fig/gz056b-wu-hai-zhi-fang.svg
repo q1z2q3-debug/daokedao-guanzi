@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">度地除五害，治水有常</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">择不倾之地建国，除五害备水，素有备豫具</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">度地建国</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">乡山经水，城郭沟堤</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">五害以水为大</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">水旱风厉虫，除乃可治民</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">水官常备</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">五水辨性，器械锢藏里中</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">四条要点</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">经枝谷川渊五水，因其利往扼之</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">置水官都匠，行水道堤城缮治</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">笼臿板筑什六，土车雨輂各有籍</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">春三月土刚作堤，岁埤增固其地</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">因势利导</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">顺水之性，不与水争</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">堤坊因势而筑</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">知避四刑</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">大寒大暑大风大雨</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">备豫所以死伤寡</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">备在平日，不在临灾；岁修增而无已，福及孙子</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">圣人居国不倾之地，除五害、备水患而民无患。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ056 · 卷十八 度地第五十七</text>
+</svg>

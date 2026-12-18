@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">九变：民之致死，皆有所系</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">不德其上，有数以至；无系而责死战，是谓三闇</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">本业</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">坟墓田宅足居</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">宗族教泽</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">乡党宗族慈爱厚</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">地利形势</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">泽谷之利险阻</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">九变四组</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">罚严可畏，赏明足劝</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">深怨于敌，厚功于上</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">所系在平日，非临事办</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">安民所安，后用驱激</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">三闇之戒</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">恃不信之人求智用</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">恃不守之民欲以固</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">不战之卒</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">将不战之卒幸胜</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">不明其本，是谓闇</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">九变所系，正是三闇对治之方。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">民之致死，皆有所系；无系而求死战，是谓三闇。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ048 · 卷十五 短语 · 九变第四十四</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">先慎于己，法立不用</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">藏禁于心，先慎诸己；法为天下之仪</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">先慎于己</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">身为本，法为末</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">法为仪准</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">决疑明是非，百姓县命</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">养节于中</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">足用而止，气情不营</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">四条要点</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">禁藏胸胁，祸避万里之外</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">必诛不赦，为人致利除害</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">法立而不用，刑设而不行</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">因势利导，不推不引而民自富</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">有刑至无刑</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">法简易而民得全</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">先易后难</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">无刑至有刑</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">刑烦而奸反多</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">先难后易</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">主视法严于亲戚，吏举令敬于师长</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">禁藏于胸胁之内，法立于上而民全于下。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ052 · 卷十七 禁藏第五十三</text>
+</svg>

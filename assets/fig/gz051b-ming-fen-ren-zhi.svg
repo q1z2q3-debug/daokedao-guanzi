@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">明分任职，三本定国</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">官各有分而不蔽，观其微、承其教而后知人</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">明分任职</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">分定则职不相侵</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">兵民三本</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">固尊质皆民自系</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">因时为治</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">先事先政先德视岁</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">四条要点</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">官各有分，分定而视听不蔽</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">三本：故土坟墓、田宅爵禄、妻子</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">牧民知疾忧德，不惧罪、不力止</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">用人以类进，曲木直木不相施</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">知人以微</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">察色辨喜怒兵甲</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">善承教非先知无形</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">因时之序</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">岁丰先事，岁饥先德</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">法无定先要在合时</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">所引者贤则贤在位，所引不肖则不肖接踵</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">明分任职则治而不乱，承教观微而后知人之细。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ051 · 卷十六 小问第五十一</text>
+</svg>

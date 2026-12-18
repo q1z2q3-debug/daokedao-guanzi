@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">参患：计定而后兵出</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">猛毅则伐，懦弱则杀；器士将主四层皆须自审，计未定出境则战自败</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">偏猛</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">轻诛杀不辜</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">偏懦</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">重诛失有罪</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">中道</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">诛暴禁邪以兵刑</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">疏义四目</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">猛毅懦弱，彼此皆有失</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">兵外诛暴、内禁邪，不可废</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">计必先定而兵出于境</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">论器、论士、论将、论主</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">四层予人</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">器滥恶者士予人</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">士不可用者将予人</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">三器之成</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">一器成往夫具</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">二器惊夫，三器游夫具</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">本篇短语二，强亦有患、弱亦有患，参中以致无患</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">患起于偏猛偏懦，兵为尊主安国之经；计未定而出境，战自败而攻自毁。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ037 · 卷十 · 参患</text>
+</svg>

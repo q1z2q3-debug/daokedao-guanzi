@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">制分：五阶相推，耳目遍知</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">先争贤士道术伎勇耳目；无沟垒而有耳目，坚瑕随士强弱，治乱各有分数</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">先争</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">尊爵官职禄财</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">耳目</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">日五间日一间</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">五阶</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">治富强胜制</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">疏义四目</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">先争圣人贤士与道术知能</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">前行多修，前政多善，非一朝一夕</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">无沟垒而有耳目，四不戒兵</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">治富有器事，强胜制各有数理分</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">坚瑕之辨</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">攻坚则轫</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">乘虚则神，刃游于闲</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">五阶相推</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">治者所道富</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">富者所道强，强者所道胜</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">本篇短语三，由治国至于制天下，阶级不爽</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">用兵先争人材，遍知敌国之情；坚瑕随士强弱，治乱富强分数不爽。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ038 · 卷十 · 制分</text>
+</svg>

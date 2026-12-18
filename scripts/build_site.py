@@ -30,6 +30,9 @@ figure.fig{margin:26px 0 8px;padding:0;overflow-x:auto;-webkit-overflow-scrollin
 figure.fig svg{width:100%;height:auto;display:block}
 figure.fig figcaption{font-size:12.5px;color:#7C6D5C;letter-spacing:.08em;margin-top:8px;text-align:center}
 figure.fig figcaption a{color:#994433;text-decoration:none;border-bottom:1px solid #DCD5C8}
+figure.fig.story .phslot{width:100%;box-sizing:border-box;border:1px dashed #D8CFBE;background:#FAF7F1;padding:42px 28px;text-align:center}
+figure.fig.story .phslot .phmark{display:inline-block;font-size:12.5px;letter-spacing:.18em;color:#994433;border:1px solid #E3D6C6;padding:4px 10px;border-radius:2px;background:#fff}
+figure.fig.story .phslot p{margin:16px auto 0;max-width:34em;font-size:13px;line-height:1.9;color:#8a8378}
 figure.fig.story iframe{display:block}
 @media (max-width:640px){figure.fig figcaption{font-size:11.5px;padding:0 8px}
 figure.fig svg{width:620px;max-width:none;margin:0 4px}}
@@ -66,6 +69,14 @@ def fig_inline(key, caption):
 def story_inline(key, caption):
     path = os.path.join(DOCS, "fig", key + ".html")
     if not os.path.exists(path):
+        ph = os.path.join(ROOT, "assets", "story", key + ".ph")
+        if os.path.exists(ph):
+            note = open(ph, encoding="utf-8").read().strip().splitlines()
+            note = note[1] if len(note) > 1 else note[0]
+            return ('<figure class="fig story"><div class="phslot">'
+                    '<span class="phmark">图一 · 待图位</span><p>%s</p></div>'
+                    '<figcaption>%s</figcaption></figure>'
+                    % (note, caption))
         return '<p class="todo">（缺图：%s）</p>' % key
     return ('<figure class="fig story"><iframe src="../fig/%s.html" title="%s" loading="eager" '
             'style="width:100%%;border:1px solid #DCD5C8;background:#F7F4EE;min-height:1560px"></iframe>'

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">五行：五官应天</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">五行御时令，五官正人位，人与天调然后天地之美生</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">五行御</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">七十二日成岁</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">六相分方</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">各辩一方任官</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">五声既调</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">正天时人位</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">疏义四目</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">天道九制，地理八制，人道六制</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">黄帝得六相而天地治，神明至</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">春土师，夏司徒，秋司马，冬李</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">人与天调，然后天地之美生</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">顺御成岁</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">木火土金水，各发其令</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">养长收藏，根本美而岁丰</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">逆御致灾</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">斩伐急政，筑台攻山决塞</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">各以其类，七十二日而毕</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">五行篇，五官配五行，顺时而御，人与天调</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">五官配五行以应天时，人与天调；顺木火土金水之御，政不逆天</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ045 · 五行</text>
+</svg>

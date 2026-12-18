@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">以时行与相壤定籍</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">开阖皆在上，无求于民；时是根，筴是干</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">守始岁藏三分</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">国用不足递加，丰年预留平准</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">凶岁兴役</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">修台榭以平国筴，以工代赈</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">相壤定籍</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">上腴闲下补，振贫不足</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">四条要点</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">战国修城池失地用，王国以时行</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">岁藏三分，十年必有五年之余</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">持流：按一人耕几人食定田筴</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">谷独贵独贱，谷重万物轻</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">以工代赈</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">前提是岁藏三分有余</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">无积藏仿役便是夺本</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">以上补下</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">执上腴之数籍下瘠之田</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">是重困其民</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">筴在上而籍在下，二者不可混</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">守始持流而相壤定籍，国用乃不求于民。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ064 · 卷二十一 乘马数第六十九</text>
+</svg>

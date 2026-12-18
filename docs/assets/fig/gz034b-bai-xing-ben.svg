@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">霸形：百姓为本</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">轻税敛、缓刑政、举事以时；令行无忧，而后言乐</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">民为本</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">忧饥惧死伤劳</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">辨哀乐</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">令行乃无忧</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">存亡继绝</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">封杞邢卫</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">疏义四目</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">民归如流水，霸形先成于民</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">忧未解而强乐，是以哀为乐</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">不争强分利，以信结诸侯</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">文令不行，继之以武令</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">召陵之令</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">毋曲隄 毋废适子</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">无置妾以为妻</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">前后之乐</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">前乐掩忧</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">后乐解忧</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">言脱于口而令行天下，游钟磬间而无兵革之忧。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">百姓为君之本，乐不在钟磬；令行天下、兵革无忧，而后可言乐。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ034 · 卷九 内言 · 霸形第二十二</text>
+</svg>

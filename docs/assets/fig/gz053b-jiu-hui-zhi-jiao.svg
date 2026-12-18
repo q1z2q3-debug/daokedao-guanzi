@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">九惠之教，民得其养</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">入国四旬而行九惠，官有专掌，穷得上通</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">九惠先养无告</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">自生养至死祭皆有处</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">官有专掌</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">节次有等差，恩泽可继</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">官乡相维</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">乡党举目，穷不壅蔽</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">四条要点</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">老老慈幼恤孤养疾，合独问疾</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">通穷振困接绝，各掌其官</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">年七十以上递免征役，馈肉有节</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">恤孤属之乡党，养孤之家亦免征</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">惠为政本</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">九惠先行，民有系心</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">禁令乃可后施</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">养有退限</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">能事而后止，殊身而后止</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">非以养惰民</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">振困凶岁乃行，接绝于死事，结人心于患难</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">九惠之教行于国，老幼孤疾皆有所养。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ053 · 卷十八 入国第五十四</text>
+</svg>

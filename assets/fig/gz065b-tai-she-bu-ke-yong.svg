@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">内定而后可持天下</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">侈靡之数有壤制之限，内不定不能持外</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">泰奢之数</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">侈饰宫室衣服，定壤大国排场</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">内定为本</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">壤辟民留，仓廪实知礼节</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">十年之蓄</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">视岁而藏，十胜尽有的底气</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">四条要点</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">危隘之国效泰奢，农夫寒耕暑芸力归上</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">无委致围，城肥致冲</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">岁藏一十年而十，岁藏二五年而十</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">十胜尽有，发如风雨，不待权与</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">侈有次序</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">非一概反对宫室服礼</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">所戒无积蓄而侈</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">借权之辨</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">用非其有须有内蓄为前提</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">无本借权乃佚田之说</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">内无委积，城肥反致冲；外援只能锦上添花</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">无积蓄不可以用人，无积财无以劝下。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ065 · 卷二十二 事语第七十一</text>
+</svg>
