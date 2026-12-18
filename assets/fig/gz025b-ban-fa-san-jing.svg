@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">法天合德，植固不动</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">版法者，择政要载之于版，为常法也</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">三经</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">天植·风雨·高下</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">去喜怒</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">赏罚不出喜怒</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">正法度</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">罪杀不赦必信</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">观终计穷 · 庆勉爵禄</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">举所美必观其所终</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">废所恶必计其所穷</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">用财不啬，用力不苦</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">召远修近，闭祸除怨</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">庆勉休之</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">敦敬·有功·有名</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">三层劝勉，众乃胜任</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">任贤同利</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">修长在乎任贤</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">安高在乎同利</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">三经既饬，君乃有国</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">去喜怒之私，植正法之度，兼爱无遗而众乃胜任。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">GZ025 · 版法</text>
+</svg>
